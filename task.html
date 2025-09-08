@@ -1,0 +1,82 @@
+<html>
+	<head>
+		<title>Conditional</title>
+	</head>
+	<body>
+		<script>
+			/*1,odd or even number*/
+			num = prompt("Enter value:");
+			num=Number(num);
+			if(num%2==0){
+				document.write("Even number"+"<br>")
+			}
+			else{
+				document.write("Odd number"+"<br>")
+			}
+			
+			
+			/*2,voter eligiblity*/
+			age = prompt ("Enter your age:");
+			age=Number(age);
+			if(age>=0 && age<=18){
+				document.write("Not eligible"+"<br>")
+			
+			}
+			else if(age>=18 && age<=60){
+				document.write("Eligible"+"<br>")
+			}
+			else{
+				document.write("Senior Citizen"+"<br>")
+			}
+			
+			/*3,Grade*/
+			marks = prompt("Enter your marks:");
+			marks=Number(marks);
+			if(marks>=0 && marks<=40){
+				document.write("F"+"<br>")
+			}
+			else if(marks>=40 && marks<=60){
+				document.write("D grade"+"<br>")
+			}
+			else if(marks>=60 && marks<=80){
+				document.write("B grade"+"<br>")
+			}
+			else if(marks>=80 && marks<=90){
+				document.write("A grade"+"<br>")
+			}
+			else{
+				document.write("A+ grade"+"<br>")
+			}
+			
+			/*4,Greatest number*/
+			x = prompt("Enter x:");
+			x=Number(x);
+			y = prompt("Enter y:");
+			y=Number(y);
+			z = prompt("Enter z:");
+			z=Number(z);
+			if(x>y && x>z){
+				document.write("A is Greatest")
+			}
+			else if(y>x && y>z){
+				document.write("B is Greatest")
+				
+			}
+			else{
+				document.write("C is Greatest")
+			}
+			
+			
+			
+			
+			
+			
+			
+			
+			
+		</script>
+		
+	
+	
+	</body>
+</html>
